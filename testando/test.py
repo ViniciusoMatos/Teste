@@ -1,14 +1,10 @@
-nome = input("digite seu nome ")
-print("Olá, " + nome + "! Bem-vindo(a) ao programa.")
+valor_arrecadado = float(input("Digite quanto foi arrecadado:"))
 
-jogo = input("Digite o jogo que deseja jogar.")
+gasto = float(input("Digite quanto foi gasto:"))
 
-print("Você escolheu jogar " + jogo + ". Divirta-se!")
+imposto = valor_arrecadado * 0.1
 
-jogo_da_velha = input("Digite 'Enter' para jogar o jogo da velha.")
+lucro = valor_arrecadado - gasto - imposto
 
-if jogo_da_velha.lower() == "jogo da velha":
-    print("Vamos começar!")
-  
-# Aqui você pode adicionar a lógica do jogo da velha
+print("seu lucro é de", lucro) 
 
