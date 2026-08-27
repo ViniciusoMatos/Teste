@@ -6,5 +6,5 @@ imposto = valor_arrecadado * 0.1
 
 lucro = valor_arrecadado - gasto - imposto
 
-print("seu lucro é de", lucro) 
+print("seu lucro é de", round(lucro, 1)) 
 
